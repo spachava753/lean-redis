@@ -10,3 +10,7 @@ The plan has two stages, in order: first, verify what can be verified by proving
 ## Status
 
 Just started. Nothing is built yet.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
